@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-labelledby="t d">
+  <title id="t">Сантехник в Минске</title>
+  <desc id="d">Отвод трубы и капля воды</desc>
+  <rect width="32" height="32" rx="6" fill="#0D0F10"/>
+  <path d="M9.5 10H20v13.2" fill="none" stroke="#FFFFFF" stroke-width="4.2"/>
+  <path d="M13 13.7C13 13.7 10.5 17.7 10.5 19.5a2.5 2.5 0 0 0 5 0c0-1.8-2.5-5.8-2.5-5.8Z" fill="#1D4ED8"/>
+</svg>
